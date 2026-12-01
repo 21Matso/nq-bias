@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_utc": "2026-11-30T22:37:09.438792+00:00",
-  "generated_oslo": "2026-11-30 23:36",
-  "phase": "followup",
+  "generated_utc": "2026-12-01T14:27:44.392678+00:00",
+  "generated_oslo": "2026-12-01 15:27",
+  "phase": "live",
   "next_open_date": "2026-12-01",
   "next_open_oslo": "15:30",
   "next_open_label": "tir 01.12",
@@ -11,7 +11,7 @@
   "error": null
  },
  "journal": {
-  "logged": 16,
+  "logged": 17,
   "with_outcome": 15,
   "directional": 7,
   "hits": 2,
@@ -30,6 +30,17 @@
    }
   ],
   "rows": [
+   {
+    "date": "2026-12-01",
+    "run_time_oslo": "15:27",
+    "p_cal": 0.657,
+    "bias": "BULLISH",
+    "strength": "Tydelig",
+    "fh_ret_pct": null,
+    "nq_points": null,
+    "outcome": null,
+    "correct": null
+   },
    {
     "date": "2026-11-30",
     "run_time_oslo": "15:22",
@@ -1562,7 +1573,7 @@
    "p": 0.008386,
    "excess": 34.315741
   },
-  "trained_on": "2026-11-30 15:00",
+  "trained_on": "2026-12-01 15:27",
   "n_train": 3719,
   "features": [
    {
@@ -1646,14 +1657,14 @@
  },
  "today": {
   "model_version": 2,
-  "date": "2026-11-30",
-  "weekday": "man",
-  "run_oslo": "15:22",
-  "run_et": "09:22",
+  "date": "2026-12-01",
+  "weekday": "tir",
+  "run_oslo": "15:27",
+  "run_et": "09:27",
   "open_oslo": "15:30",
-  "minutes_before_open": 7.072765,
-  "p": 0.690311,
-  "p_raw": 0.690311,
+  "minutes_before_open": 2.830666,
+  "p": 0.656969,
+  "p_raw": 0.656969,
   "bias": "BULLISH",
   "strength": "Tydelig",
   "class_hist": {
@@ -1662,30 +1673,22 @@
    "hit_rate": 0.585062,
    "signed_bp": 15.516981
   },
-  "nq_price": 26924.5,
-  "typical_points": 161.063601,
+  "nq_price": 27184.25,
+  "typical_points": 162.617437,
   "bull": [
    {
     "key": "on_range_z",
     "label": "Overnight-range (størrelse)",
-    "value": "+3.27σ",
-    "pp": 7.310854,
+    "value": "+3.65σ",
+    "pp": 8.8972,
     "why": "Volatilitet",
-    "missing": false
-   },
-   {
-    "key": "monday",
-    "label": "Mandag",
-    "value": "Ja",
-    "pp": 3.726562,
-    "why": "Ukedagseffekt",
     "missing": false
    },
    {
     "key": "fh_mom5_z",
     "label": "Første time, snitt 5 dager",
     "value": "-0.33σ",
-    "pp": 2.63033,
+    "pp": 2.772795,
     "why": "Første time har gått motsatt vei av de siste dagenes første time oftere enn tilfeldig.",
     "missing": false
    },
@@ -1693,7 +1696,7 @@
     "key": "fh_mom20_z",
     "label": "Første time, snitt 20 dager",
     "value": "-0.09σ",
-    "pp": 1.678176,
+    "pp": 1.76907,
     "why": "Første time har gått motsatt vei av snittet de siste 20 dagene oftere enn tilfeldig.",
     "missing": false
    }
@@ -1702,8 +1705,8 @@
    {
     "key": "vix_ts",
     "label": "VIX/VIX3M − 1",
-    "value": "1.00",
-    "pp": -0.794808,
+    "value": "0.97",
+    "pp": -0.613781,
     "why": "Backwardation → oversolgt",
     "missing": false
    }
@@ -1718,12 +1721,12 @@
     "up_recent": 0.524568
    },
    {
-    "name": "Alle mandager",
-    "n": 697,
-    "up": 0.578192,
-    "bp": 6.725313,
-    "n_recent": 142,
-    "up_recent": 0.577465
+    "name": "Alle tirsdager",
+    "n": 763,
+    "up": 0.500655,
+    "bp": 1.476968,
+    "n_recent": 157,
+    "up_recent": 0.503185
    },
    {
     "name": "Første time har vært svak de siste 20 dagene (laveste 20 %)",
@@ -1735,129 +1738,150 @@
    },
    {
     "name": "Månedsskifte",
-    "n": 718,
-    "up": 0.529248,
-    "bp": 3.121356,
-    "n_recent": 144,
-    "up_recent": 0.590278
+    "n": 719,
+    "up": 0.528512,
+    "bp": 2.971022,
+    "n_recent": 145,
+    "up_recent": 0.586207
    }
   ],
   "market": [
    {
     "name": "NQ future",
-    "last": 26924.5,
-    "chg": 0.4908
+    "last": 27184.25,
+    "chg": 0.37663
    },
    {
     "name": "ES future",
-    "last": 7333.0,
-    "chg": 0.225518
+    "last": 7373.75,
+    "chg": 0.370925
    },
    {
     "name": "Nasdaq-100 (QQQ) premarket",
-    "last": 654.41,
-    "chg": 1.159362
+    "last": 660.7093,
+    "chg": 0.41633
    },
    {
     "name": "S&P 500 (SPY) premarket",
-    "last": 730.615,
-    "chg": 0.508446
+    "last": 735.13,
+    "chg": 0.420051
    },
    {
     "name": "Halvledere (SMH) premarket",
-    "last": 443.95,
-    "chg": 2.30441
+    "last": 457.13,
+    "chg": 1.946924
    },
    {
     "name": "10-års Treasury future",
-    "last": 106.4375,
-    "chg": -0.088002
+    "last": 106.078125,
+    "chg": -0.352268
    },
    {
     "name": "Dollarindeks (DXY)",
-    "last": 104.376999,
-    "chg": 0.34899
+    "last": 104.446999,
+    "chg": 0.011491
    },
    {
     "name": "USD/JPY",
-    "last": 159.557007,
-    "chg": -0.00438
+    "last": 159.889999,
+    "chg": 0.189861
    },
    {
     "name": "Bitcoin",
-    "last": 58970.191406,
-    "chg": -1.277198
+    "last": 60456.300781,
+    "chg": 3.777612
    },
    {
     "name": "Råolje (WTI)",
-    "last": 84.330002,
-    "chg": 1.823234
+    "last": 85.519997,
+    "chg": 3.560178
    },
    {
     "name": "Gull",
-    "last": 3640.899902,
-    "chg": -0.917112
+    "last": 3663.199951,
+    "chg": 0.314922
    },
    {
     "name": "Euro Stoxx 50",
-    "last": 6108.549805,
-    "chg": 0.359472
+    "last": 6115.529785,
+    "chg": 0.35972
    }
   ],
   "regime": [
    {
     "name": "3-mnd rente (%)",
-    "level": 4.162,
-    "chg": 0.039999
+    "level": 4.207,
+    "chg": 0.06
    },
    {
     "name": "5-års rente (%)",
-    "level": 4.771,
-    "chg": 0.07
+    "level": 4.83,
+    "chg": 0.102
    },
    {
     "name": "10-års rente (%)",
-    "level": 4.944,
-    "chg": 0.032
+    "level": 5.004,
+    "chg": 0.086
    },
    {
     "name": "30-års rente (%)",
-    "level": 5.319,
-    "chg": 0.016
+    "level": 5.379,
+    "chg": 0.085
    },
    {
     "name": "Rentekurve 10 år – 3 mnd (pp)",
-    "level": 0.782,
-    "chg": -0.008
+    "level": 0.797,
+    "chg": 0.026
    },
    {
     "name": "Kreditt HYG/IEF (endring i %)",
-    "level": 0.835806,
-    "chg": -0.812856
+    "level": 0.836189,
+    "chg": 0.401845
    },
    {
     "name": "VIX (i går)",
-    "level": 23.809999,
+    "level": 21.959999,
     "chg": null
    },
    {
     "name": "VIX / VIX3M",
-    "level": 0.99958,
+    "level": 0.970393,
     "chg": null,
     "note": "contango (normalt)"
    }
   ],
-  "events": [],
+  "events": [
+   {
+    "oslo": "16:00",
+    "et": "10:00",
+    "title": "ISM Manufacturing PMI",
+    "impact": "Medium",
+    "forecast": "55.0",
+    "previous": "55.5",
+    "actual": "",
+    "where": "first_hour"
+   },
+   {
+    "oslo": "16:00",
+    "et": "10:00",
+    "title": "JOLTS Job Openings",
+    "impact": "Medium",
+    "forecast": "7.44M",
+    "previous": "7.52M",
+    "actual": "",
+    "where": "first_hour"
+   }
+  ],
   "flags": [
    "Månedsskifte-vindu"
   ],
   "headlines": [
-   "Bill Ackman sees a ‘bull run’ to end 2026",
-   "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
-   "Trump allies are battling over an ‘extinction-level event’ for U.S. hemp industry",
-   "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
-   "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
-   "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride"
+   "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+   "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+   "Anthropic shares are returning to their IPO highs. Traders are betting on even bigger gains",
+   "Comeback quandary: Why this market bounce may have trouble keeping momentum",
+   "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
+   "Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner"
   ],
   "warnings": [
    "VIKTIG: mangler fersk pris for NQ – biasen er usikker.",
