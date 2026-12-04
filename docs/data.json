@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_utc": "2026-12-04T14:22:16.890714+00:00",
-  "generated_oslo": "2026-12-04 15:22",
+  "generated_utc": "2026-12-04T14:23:34.292908+00:00",
+  "generated_oslo": "2026-12-04 15:23",
   "phase": "live",
   "next_open_date": "2026-12-04",
   "next_open_oslo": "15:30",
@@ -32,7 +32,7 @@
   "rows": [
    {
     "date": "2026-12-04",
-    "run_time_oslo": "15:22",
+    "run_time_oslo": "15:23",
     "p_cal": 0.6066,
     "bias": "BULLISH",
     "strength": "Tydelig",
@@ -1670,10 +1670,10 @@
   "model_version": 2,
   "date": "2026-12-04",
   "weekday": "fre",
-  "run_oslo": "15:22",
-  "run_et": "09:22",
+  "run_oslo": "15:23",
+  "run_et": "09:23",
   "open_oslo": "15:30",
-  "minutes_before_open": 7.995445,
+  "minutes_before_open": 6.940428,
   "p": 0.606633,
   "p_raw": 0.606633,
   "bias": "BULLISH",
@@ -1684,8 +1684,8 @@
    "hit_rate": 0.585062,
    "signed_bp": 15.516981
   },
-  "nq_price": 27177.25,
-  "typical_points": 162.575563,
+  "nq_price": 27178.5,
+  "typical_points": 162.583041,
   "bull": [
    {
     "key": "fh_mom5_z",
@@ -1775,28 +1775,28 @@
   "market": [
    {
     "name": "NQ future",
-    "last": 27177.25,
-    "chg": -1.717763
+    "last": 27178.5,
+    "chg": -1.715019
    },
    {
     "name": "ES future",
-    "last": 7379.0,
-    "chg": -0.47208
+    "last": 7379.5,
+    "chg": -0.465336
    },
    {
     "name": "Nasdaq-100 (QQQ) premarket",
-    "last": 659.6793,
-    "chg": -1.849502
+    "last": 659.55,
+    "chg": -1.86874
    },
    {
     "name": "S&P 500 (SPY) premarket",
-    "last": 734.88,
-    "chg": -0.561551
+    "last": 734.7527,
+    "chg": -0.578776
    },
    {
     "name": "Halvledere (SMH) premarket",
-    "last": 444.1097,
-    "chg": -5.351498
+    "last": 443.5488,
+    "chg": -5.471037
    },
    {
     "name": "10-års Treasury future",
@@ -1805,33 +1805,33 @@
    },
    {
     "name": "Dollarindeks (DXY)",
-    "last": 104.864998,
-    "chg": -0.207457
+    "last": 104.857002,
+    "chg": -0.215066
    },
    {
     "name": "USD/JPY",
-    "last": 160.664001,
-    "chg": -0.130532
+    "last": 160.679001,
+    "chg": -0.121208
    },
    {
     "name": "Bitcoin",
-    "last": 51693.671875,
-    "chg": -1.466552
+    "last": 51888.0,
+    "chg": -1.096143
    },
    {
     "name": "Råolje (WTI)",
-    "last": 82.32,
-    "chg": -2.255998
+    "last": 82.330002,
+    "chg": -2.25573
    },
    {
     "name": "Gull",
-    "last": 3753.5,
-    "chg": -0.363664
+    "last": 3754.600098,
+    "chg": -0.334462
    },
    {
     "name": "Euro Stoxx 50",
-    "last": 6237.399902,
-    "chg": 0.202095
+    "last": 6235.149902,
+    "chg": 0.16595
    }
   ],
   "regime": [
@@ -1842,23 +1842,23 @@
    },
    {
     "name": "5-års rente (%)",
-    "level": 4.873,
-    "chg": 0.127
+    "level": 4.875,
+    "chg": 0.129
    },
    {
     "name": "10-års rente (%)",
-    "level": 5.032,
-    "chg": 0.096
+    "level": 5.036,
+    "chg": 0.1
    },
    {
     "name": "30-års rente (%)",
-    "level": 5.385,
-    "chg": 0.06
+    "level": 5.387,
+    "chg": 0.062
    },
    {
     "name": "Rentekurve 10 år – 3 mnd (pp)",
-    "level": 0.825,
-    "chg": 0.042
+    "level": 0.829,
+    "chg": 0.046
    },
    {
     "name": "Kreditt HYG/IEF (endring i %)",
@@ -1934,7 +1934,7 @@
    "Månedsskifte-vindu"
   ],
   "headlines": [
-   "Labor market slams on brakes as jobs fell by 6,000 in November; unemployment at 4%",
+   "Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed",
    "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
    "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
    "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
