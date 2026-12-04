@@ -1,21 +1,21 @@
 {
  "meta": {
-  "generated_utc": "2026-12-04T14:24:41.952226+00:00",
-  "generated_oslo": "2026-12-04 15:24",
-  "phase": "live",
-  "next_open_date": "2026-12-04",
+  "generated_utc": "2026-12-04T15:54:53.607569+00:00",
+  "generated_oslo": "2026-12-04 16:54",
+  "phase": "followup",
+  "next_open_date": "2026-12-07",
   "next_open_oslo": "15:30",
-  "next_open_label": "fre 04.12",
+  "next_open_label": "man 07.12",
   "next_bias_oslo": "15:00–15:25",
   "source_errors": [],
   "error": null
  },
  "journal": {
   "logged": 18,
-  "with_outcome": 16,
-  "directional": 8,
+  "with_outcome": 17,
+  "directional": 9,
   "hits": 3,
-  "hit_rate": 0.375,
+  "hit_rate": 0.333333,
   "neutral_days": 8,
   "by_strength": [
    {
@@ -25,8 +25,8 @@
    },
    {
     "name": "Tydelig",
-    "n": 7,
-    "hit_rate": 0.285714
+    "n": 8,
+    "hit_rate": 0.25
    }
   ],
   "rows": [
@@ -36,10 +36,10 @@
     "p_cal": 0.6066,
     "bias": "BULLISH",
     "strength": "Tydelig",
-    "fh_ret_pct": null,
-    "nq_points": null,
-    "outcome": null,
-    "correct": null
+    "fh_ret_pct": -0.851,
+    "nq_points": -230.2,
+    "outcome": "NED",
+    "correct": "nei"
    },
    {
     "date": "2026-12-01",
