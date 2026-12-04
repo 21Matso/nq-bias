@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_utc": "2026-12-04T14:12:17.013429+00:00",
-  "generated_oslo": "2026-12-04 15:12",
+  "generated_utc": "2026-12-04T14:22:16.890714+00:00",
+  "generated_oslo": "2026-12-04 15:22",
   "phase": "live",
   "next_open_date": "2026-12-04",
   "next_open_oslo": "15:30",
@@ -32,7 +32,7 @@
   "rows": [
    {
     "date": "2026-12-04",
-    "run_time_oslo": "15:12",
+    "run_time_oslo": "15:22",
     "p_cal": 0.6066,
     "bias": "BULLISH",
     "strength": "Tydelig",
@@ -1670,10 +1670,10 @@
   "model_version": 2,
   "date": "2026-12-04",
   "weekday": "fre",
-  "run_oslo": "15:12",
-  "run_et": "09:12",
+  "run_oslo": "15:22",
+  "run_et": "09:22",
   "open_oslo": "15:30",
-  "minutes_before_open": 17.994604,
+  "minutes_before_open": 7.995445,
   "p": 0.606633,
   "p_raw": 0.606633,
   "bias": "BULLISH",
@@ -1684,8 +1684,8 @@
    "hit_rate": 0.585062,
    "signed_bp": 15.516981
   },
-  "nq_price": 27110.0,
-  "typical_points": 162.17327,
+  "nq_price": 27177.25,
+  "typical_points": 162.575563,
   "bull": [
    {
     "key": "fh_mom5_z",
@@ -1775,63 +1775,63 @@
   "market": [
    {
     "name": "NQ future",
-    "last": 27110.0,
-    "chg": -1.960962
+    "last": 27177.25,
+    "chg": -1.717763
    },
    {
     "name": "ES future",
-    "last": 7370.75,
-    "chg": -0.583356
+    "last": 7379.0,
+    "chg": -0.47208
    },
    {
     "name": "Nasdaq-100 (QQQ) premarket",
-    "last": 660.85,
-    "chg": -1.675319
+    "last": 659.6793,
+    "chg": -1.849502
    },
    {
     "name": "S&P 500 (SPY) premarket",
-    "last": 735.7499,
-    "chg": -0.443842
+    "last": 734.88,
+    "chg": -0.561551
    },
    {
     "name": "Halvledere (SMH) premarket",
-    "last": 444.8,
-    "chg": -5.204382
+    "last": 444.1097,
+    "chg": -5.351498
    },
    {
     "name": "10-års Treasury future",
-    "last": 105.796875,
-    "chg": 0.355714
+    "last": 105.8125,
+    "chg": 0.370535
    },
    {
     "name": "Dollarindeks (DXY)",
-    "last": 104.814003,
-    "chg": -0.255985
+    "last": 104.864998,
+    "chg": -0.207457
    },
    {
     "name": "USD/JPY",
-    "last": 160.563004,
-    "chg": -0.193312
+    "last": 160.664001,
+    "chg": -0.130532
    },
    {
     "name": "Bitcoin",
-    "last": 51964.101562,
-    "chg": -0.951086
+    "last": 51693.671875,
+    "chg": -1.466552
    },
    {
     "name": "Råolje (WTI)",
-    "last": 82.339996,
-    "chg": -2.232255
+    "last": 82.32,
+    "chg": -2.255998
    },
    {
     "name": "Gull",
-    "last": 3736.399902,
-    "chg": -0.817585
+    "last": 3753.5,
+    "chg": -0.363664
    },
    {
     "name": "Euro Stoxx 50",
-    "last": 6239.370117,
-    "chg": 0.233746
+    "last": 6237.399902,
+    "chg": 0.202095
    }
   ],
   "regime": [
