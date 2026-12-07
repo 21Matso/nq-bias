@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_utc": "2026-12-07T14:00:35.075481+00:00",
-  "generated_oslo": "2026-12-07 15:00",
+  "generated_utc": "2026-12-07T14:12:19.459005+00:00",
+  "generated_oslo": "2026-12-07 15:12",
   "phase": "live",
   "next_open_date": "2026-12-07",
   "next_open_oslo": "15:30",
@@ -32,8 +32,8 @@
   "rows": [
    {
     "date": "2026-12-07",
-    "run_time_oslo": "15:00",
-    "p_cal": 0.6463,
+    "run_time_oslo": "15:12",
+    "p_cal": 0.6465,
     "bias": "BULLISH",
     "strength": "Tydelig",
     "fh_ret_pct": null,
@@ -1681,12 +1681,12 @@
   "model_version": 2,
   "date": "2026-12-07",
   "weekday": "man",
-  "run_oslo": "15:00",
-  "run_et": "09:00",
+  "run_oslo": "15:12",
+  "run_et": "09:12",
   "open_oslo": "15:30",
-  "minutes_before_open": 29.989375,
-  "p": 0.646294,
-  "p_raw": 0.646294,
+  "minutes_before_open": 17.992982,
+  "p": 0.646451,
+  "p_raw": 0.646451,
   "bias": "BULLISH",
   "strength": "Tydelig",
   "class_hist": {
@@ -1695,22 +1695,22 @@
    "hit_rate": 0.585062,
    "signed_bp": 15.516981
   },
-  "nq_price": 26602.5,
-  "typical_points": 159.137382,
+  "nq_price": 26623.0,
+  "typical_points": 159.260014,
   "bull": [
    {
     "key": "monday",
     "label": "Mandag",
     "value": "Ja",
-    "pp": 3.984834,
+    "pp": 3.98403,
     "why": "Ukedagseffekt",
     "missing": false
    },
    {
     "key": "on_range_z",
     "label": "Overnight-range (størrelse)",
-    "value": "+1.77σ",
-    "pp": 2.976023,
+    "value": "+1.78σ",
+    "pp": 2.991189,
     "why": "Volatilitet",
     "missing": false
    },
@@ -1718,7 +1718,7 @@
     "key": "fh_mom5_z",
     "label": "Første time, snitt 5 dager",
     "value": "-0.33σ",
-    "pp": 2.812627,
+    "pp": 2.812059,
     "why": "Første time har gått motsatt vei av de siste dagenes første time oftere enn tilfeldig.",
     "missing": false
    },
@@ -1726,7 +1726,7 @@
     "key": "fh_mom20_z",
     "label": "Første time, snitt 20 dager",
     "value": "-0.09σ",
-    "pp": 1.794483,
+    "pp": 1.794121,
     "why": "Første time har gått motsatt vei av snittet de siste 20 dagene oftere enn tilfeldig.",
     "missing": false
    }
@@ -1736,7 +1736,7 @@
     "key": "vix_ts",
     "label": "VIX/VIX3M − 1",
     "value": "0.96",
-    "pp": -0.552578,
+    "pp": -0.552466,
     "why": "Backwardation → oversolgt",
     "missing": false
    }
@@ -1778,63 +1778,63 @@
   "market": [
    {
     "name": "NQ future",
-    "last": 26602.5,
-    "chg": -1.195937
+    "last": 26623.0,
+    "chg": -1.119798
    },
    {
     "name": "ES future",
-    "last": 7268.75,
-    "chg": -0.468985
+    "last": 7272.0,
+    "chg": -0.424483
    },
    {
     "name": "Nasdaq-100 (QQQ) premarket",
-    "last": 646.58,
-    "chg": -1.217629
+    "last": 647.65,
+    "chg": -1.054158
    },
    {
     "name": "S&P 500 (SPY) premarket",
-    "last": 724.7,
-    "chg": -0.475167
+    "last": 725.29,
+    "chg": -0.39414
    },
    {
     "name": "Halvledere (SMH) premarket",
-    "last": 424.5497,
-    "chg": -3.684364
+    "last": 425.98,
+    "chg": -3.359878
    },
    {
     "name": "10-års Treasury future",
-    "last": 106.0,
-    "chg": 0.073757
+    "last": 105.953125,
+    "chg": 0.029503
    },
    {
     "name": "Dollarindeks (DXY)",
-    "last": 104.610001,
-    "chg": -0.294511
+    "last": 104.655998,
+    "chg": -0.25067
    },
    {
     "name": "USD/JPY",
-    "last": 160.412003,
-    "chg": -0.165543
+    "last": 160.434006,
+    "chg": -0.151849
    },
    {
     "name": "Bitcoin",
-    "last": 46589.761719,
-    "chg": -4.319132
+    "last": 46702.628906,
+    "chg": -4.087338
    },
    {
     "name": "Råolje (WTI)",
-    "last": 83.309998,
-    "chg": 0.072069
+    "last": 83.389999,
+    "chg": 0.168167
    },
    {
     "name": "Gull",
-    "last": 3793.199951,
-    "chg": -0.46707
+    "last": 3783.5,
+    "chg": -0.721595
    },
    {
     "name": "Euro Stoxx 50",
-    "last": 6187.589844,
-    "chg": -0.224782
+    "last": 6186.649902,
+    "chg": -0.239939
    }
   ],
   "regime": [
