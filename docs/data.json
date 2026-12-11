@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_utc": "2026-12-10T09:53:40.856727+00:00",
-  "generated_oslo": "2026-12-10 10:53",
+  "generated_utc": "2026-12-11T05:57:49.171047+00:00",
+  "generated_oslo": "2026-12-11 06:57",
   "phase": "followup",
-  "next_open_date": "2026-12-10",
+  "next_open_date": "2026-12-11",
   "next_open_oslo": "15:30",
-  "next_open_label": "tor 10.12",
+  "next_open_label": "fre 11.12",
   "next_bias_oslo": "15:00–15:25",
   "source_errors": [],
   "error": null
@@ -1595,7 +1595,7 @@
    "p": 0.008386,
    "excess": 34.315741
   },
-  "trained_on": "2026-12-10 04:15",
+  "trained_on": "2026-12-11 06:57",
   "n_train": 3719,
   "features": [
    {
