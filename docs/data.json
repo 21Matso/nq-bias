@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_utc": "2026-12-18T00:54:31.228617+00:00",
-  "generated_oslo": "2026-12-18 01:54",
+  "generated_utc": "2026-12-18T17:45:48.371159+00:00",
+  "generated_oslo": "2026-12-18 18:45",
   "phase": "followup",
-  "next_open_date": "2026-12-18",
+  "next_open_date": "2026-12-21",
   "next_open_oslo": "15:30",
-  "next_open_label": "fre 18.12",
+  "next_open_label": "man 21.12",
   "next_bias_oslo": "15:00–15:25",
   "source_errors": [],
   "error": null
