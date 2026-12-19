@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_utc": "2026-12-18T19:28:55.357833+00:00",
-  "generated_oslo": "2026-12-18 20:28",
+  "generated_utc": "2026-12-19T00:49:47.450440+00:00",
+  "generated_oslo": "2026-12-19 01:49",
   "phase": "followup",
   "next_open_date": "2026-12-21",
   "next_open_oslo": "15:30",
@@ -1595,7 +1595,7 @@
    "p": 0.008386,
    "excess": 34.315741
   },
-  "trained_on": "2026-12-18 01:54",
+  "trained_on": "2026-12-19 01:49",
   "n_train": 3719,
   "features": [
    {
